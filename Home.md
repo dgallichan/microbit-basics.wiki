@@ -3,7 +3,7 @@ This Wiki page collects information on how to get started using the micro:bit, p
 # What is the micro:bit?
 It's a mini 'computer' on a single small circuit board, which is cheap (~£12 each) that was developed to help children learn basic coding schools, and they are already in schools across the UK (and worldwide!). There are two main versions of the micro:bit - v1 (2016) and v2 (Oct 2020). The v2 is backwards compatible, but also adds a speaker, a microphone and significantly more on-board memory. This is an overview of the main features:
 
-![image of microbit v2](https://cdn.sanity.io/images/ajwvhvgo/production/4de361b622ac9bf5e8b9c3109a3935dd47b96167-1490x609.png?w=653&q=80&fit=max&auto=format)
+![image of microbit v2](https://cdn.sanity.io/images/ajwvhvgo/production/4de361b622ac9bf5e8b9c3109a3935dd47b96167-1490x609.png?w=653&q=80&fit=max&auto=format&bg=FFFFFF)
 
 You can find a more comprehensive list of features here: [https://microbit.org/get-started/user-guide/overview/](https://microbit.org/get-started/user-guide/overview/)
 
