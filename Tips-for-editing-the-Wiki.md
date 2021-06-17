@@ -1,7 +1,7 @@
 # Wiki editing tips
 
 ## Basic formatting
-The Wiki is written in a format known as 'markdown' - this uses the '.md' file extension and is an easy way to produce basic text formatting from a simple text file. You can find detailed information on the [different formatting options here](https://confluence.atlassian.com/bitbucketserver/markdown-syntax-guide-776639995.html), but the most useful are probably:
+The Wiki is written in a format known as 'markdown' - this uses the '.md' file extension and is an easy way to produce basic text formatting from a simple text file. You can find detailed information on the [different formatting options here](https://guides.github.com/features/mastering-markdown/), but the most useful are probably:
 
 ```
 # Header1
