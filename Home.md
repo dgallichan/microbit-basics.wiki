@@ -1,7 +1,5 @@
 This Wiki page collects information on how to get started using the micro:bit, particularly in an Engineering context. Anyone is welcome to make edits to the pages to update the information and add useful info. You can get some tips on how to [contribute to the Wiki here](https://bitbucket.org/dgallichan/getting-started-with-microbit/wiki/Tips%20for%20editing%20this%20wiki).
 
-[TOC]
-
 # What is the micro:bit?
 It's a mini 'computer' on a single small circuit board, which is cheap (~£12 each) that was developed to help children learn basic coding schools, and they are already in schools across the UK (and worldwide!). There are two main versions of the micro:bit - v1 (2016) and v2 (Oct 2020). The v2 is backwards compatible, but also adds a speaker, a microphone and significantly more on-board memory. This is an overview of the main features:
 
