@@ -29,9 +29,9 @@ It is worth noting that 'radio' (and/or bluetooth) features are currently (R2021
 ## Using USB serial communication from Matlab to pass on to the microbit
 This is the best method I've found so far to easily allow Matlab to 'talk' to a remote microbit - you can have a local microbit connected via USB which Matlab can communicate with over the serial connection, and then this local microbit can use the microbit radio to talk to the remote one. I used this to pass on basic radio control via Matlab of the bitbot:
 
-* Matlab code: [https://github.com/dgallichan/microbit-basics/blob/main/matlab/serialRadioControl.m]()
-* MakeCode for bitbot microbit:
-* MakeCode for USB-connected microbit: 
+* Matlab code: [https://github.com/dgallichan/microbit-basics/blob/main/matlab/serialRadioControl.m](https://github.com/dgallichan/microbit-basics/blob/main/matlab/serialRadioControl.m)
+* MakeCode for bitbot microbit: [https://github.com/dgallichan/robotRemoteDriveTest_robot](https://github.com/dgallichan/robotRemoteDriveTest_robot)
+* MakeCode for USB-connected microbit: [https://github.com/dgallichan/robotRemoteDriveTest_matlab](https://github.com/dgallichan/robotRemoteDriveTest_matlab)
 
 
 ### _This page still needs completing with more info on Matlab and Simulink!_
