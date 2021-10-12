@@ -29,7 +29,7 @@ You can also do Python programming for the micro:bit directly in your browser - 
 ## Matlab & Simulink
 Matlab can be a really useful tool for working with data from the micro:bit (although you can't use Matlab itself to create code that _runs_ on the micro:bit, you would need to use Simulink for that). There is a [separate page here](https://bitbucket.org/dgallichan/getting-started-with-micro-bit/wiki/Using%20with%20Matlab%20and%20Simulink) for more info on how to work with Matlab.
 
-There is a Support Package from Mathworks to allow interfacing directly with the micro:bit hardware, which you can either use to program the code which runs on the micro:bit itself, or you can run in 'external' mode where the data from the sensors feeds in real-time back to the code running on your computer. Again, more info available [on this separate page](https://bitbucket.org/dgallichan/getting-started-with-micro-bit/wiki/Using%20with%20Matlab%20and%20Simulink).
+There is a Support Package from Mathworks to allow interfacing directly with the micro:bit hardware, which you can either use to program the code which runs on the micro:bit itself, or you can run in 'external' mode where the data from the sensors feeds in real-time back to the code running on your computer. Again, more info available [on this separate page](https://github.com/dgallichan/microbit-basics/wiki/Using-micro:bit-with-Matlab-and-Simulink).
 
 ## Other options
 There are plenty of [other options too](https://microbit.org/code/#other-editors) if you want to explore them, but hopefully the main ones of interest from an Engineering perspective will be covered on this Wiki (please update the page if you find something else that is of interest!).
