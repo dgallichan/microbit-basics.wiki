@@ -51,5 +51,5 @@ Once you have flashed your microbit with this directly from the browser (you nee
 
 A simple extension of this is to have one microbit (remote) send its sensor data over the 'microbit radio' to another (connected to PC). I have created a pair of MakeCode projects to achieve this:
 
-* [micro:bit radioSender](https://github.com/dgallichan/radioSender) Needs to be on the 'remote' micro:bit
-* [micro:bit radioListener](https://github.com/dgallichan/microbitRadiolistener) Needs to be on the micro:bit connected to your PC
+* **micro:bit radioSender** [https://github.com/dgallichan/radioSender](https://github.com/dgallichan/radioSender) Needs to be on the 'remote' micro:bit
+* **micro:bit radioListener** [https://github.com/dgallichan/microbitRadiolistener](https://github.com/dgallichan/microbitRadiolistener) Needs to be on the micro:bit connected to your PC
