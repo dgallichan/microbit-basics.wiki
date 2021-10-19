@@ -44,4 +44,12 @@ Besides being quite _cool_, Scratch deserves it's honourable mention because it 
 
 # Data Logging
 If you want to view the microbit sensor data live on a connected PC, it can be as simple as making a little MakeCode project like this one:
+
 ![](https://github.com/dgallichan/testlocalserial/raw/master/.github/makecode/blocks.png)
+
+Once you have flashed your microbit with this directly from the browser (you need to be using Chrome or Edge as your browser for this to work), you should then see a button on the left 'Show Console - Device'. Click that and you can watch the live feed of the sensor data!
+
+A simple extension of this is to have one microbit (remote) send its sensor data over the 'microbit radio' to another (connected to PC). I have created a pair of MakeCode projects to achieve this:
+
+* ![micro:bit radioSender](https://github.com/dgallichan/radioSender) Needs to be on the 'remote' micro:bit
+* ![micro:bit radioListener](https://github.com/dgallichan/microbitRadiolistener) Needs to be on the micro:bit connected to your PC
