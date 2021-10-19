@@ -41,3 +41,7 @@ This is one of the examples from the Scratch micro:bit page, which lets you cont
 ![Screenshot 2021-06-16 at 15.35.52.jpg](https://bitbucket.org/repo/59r5776/images/1279034473-Screenshot%202021-06-16%20at%2015.35.52.jpg)
 
 Besides being quite _cool_, Scratch deserves it's honourable mention because it also allows something pretty special - you can connect from your browser directly to the micro:bit **via Bluetooth**, meaning you can program it without even needing to plug it in to the computer. This is quite special, and hopefully Microsoft's MakeCode will be able to do this as well soon.
+
+# Data Logging
+If you want to view the microbit sensor data live on a connected PC, it can be as simple as making a little MakeCode project like this one:
+![](https://github.com/dgallichan/testlocalserial/raw/master/.github/makecode/blocks.png)
