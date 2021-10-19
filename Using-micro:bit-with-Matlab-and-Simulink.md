@@ -5,6 +5,9 @@ This is the best method I've found so far to easily allow Matlab to 'talk' to a 
 * MakeCode for bitbot microbit: [https://github.com/dgallichan/robotRemoteDriveTest_robot](https://github.com/dgallichan/robotRemoteDriveTest_robot)
 * MakeCode for USB-connected microbit: [https://github.com/dgallichan/robotRemoteDriveTest_matlab](https://github.com/dgallichan/robotRemoteDriveTest_matlab)
 
+It is worth noting that when using the serial communication method, it can be difficult to identify which 'COM' port (on Windows) or 'usbmodem' folder (on Mac) the microbit is actually using. The 'serialRadioControl.m' example above contains code which asks the user to unplug and re-plug their microbit - and rechecks the list of connections to work out which one the microbit must be. This seems to work well on Windows, but I haven't had the chance to test it on a Mac yet.
+
+
 ## Using with Simulink
 If you want to use the Microbit with Simulink, you need to install the [Simulink Coder support package for Microbit](https://uk.mathworks.com/matlabcentral/fileexchange/60273-simulink-coder-support-package-for-bbc-micro-bit-board)
 (which also requires: Simulink, Simulink Coder, Matlab Coder). This package also includes a 'microbit' Matlab object, which can be useful for communicating directly with a connected microbit from within Matlab - but that can also be achieved directly using USB-serial commands if preferred.
