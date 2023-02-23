@@ -7,6 +7,11 @@ This is the best method I've found so far to easily allow Matlab to 'talk' to a 
 
 It is worth noting that when using the serial communication method, it can be difficult to identify which 'COM' port (on Windows) or 'usbmodem' folder (on Mac) the microbit is actually using. The 'serialRadioControl.m' example above contains code which asks the user to unplug and re-plug their microbit - and rechecks the list of connections to work out which one the microbit must be. This seems to work well on Windows, but I haven't had the chance to test it on a Mac yet.
 
+## Using USB serial communication to log data from the micro:bit
+MATLAB isn't really optimised for 'real-time' processing - but nowadays on a normal computer it can keep up with data rates via serial that are quite reasonable (maybe around 50Hz for 3 parameters) - but the live data plotting might start to get laggy. You can test this yourself with a microbit by using:
+
+* Matlab code: [https://github.com/dgallichan/microbit-basics/blob/main/matlab/matlab_log_serial.m](https://github.com/dgallichan/microbit-basics/blob/main/matlab/matlab_log_serial.m)
+* MakeCode for the microbit to send data: [https://github.com/dgallichan/microbit-serialDataToMatlab](https://github.com/dgallichan/microbit-serialDataToMatlab)
 
 ## Using with Simulink
 If you want to use the Microbit with Simulink, you need to install the [Simulink Coder support package for Microbit](https://uk.mathworks.com/matlabcentral/fileexchange/60273-simulink-coder-support-package-for-bbc-micro-bit-board)
